@@ -11,6 +11,15 @@
 
 ## Selected work
 
+### [Qwen Local Eval](https://github.com/AtelierMinuit/qwen-local-eval)
+
+Independent bilingual evaluation toolkit for Qwen models, with synthetic Spanish-language tasks, deterministic JSON validation, and local Ollama inference.
+
+**Stack:** Python · Qwen · Ollama · OpenAI-compatible APIs · MIT
+
+**Verified:** 7 unit tests passed; one real Qwen 3.5 9B inference passed on Apple Silicon. Initial smoke test, not a comprehensive benchmark.
+
+
 ### TankControl
 
 Native macOS tooling for the HP Smart Tank 500 series (private repository under publication review).
