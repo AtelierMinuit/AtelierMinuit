@@ -11,6 +11,15 @@
 
 ## Selected work
 
+### [TRAMA — Public source edition](https://github.com/AtelierMinuit/TRAMA-public)
+
+Local-first ecomap and genogram software for social work and community practice.
+
+**Stack:** TypeScript · React · Rust · Tauri · AGPL-3.0-only
+
+**Verified:** 9 unit/domain tests and production web build passed. Alpha source edition; no clinical certification claimed.
+
+
 ### [Qwen Local Eval](https://github.com/AtelierMinuit/qwen-local-eval)
 
 Independent bilingual evaluation toolkit for Qwen models, with synthetic Spanish-language tasks, deterministic JSON validation, and local Ollama inference.
