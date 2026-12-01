@@ -11,14 +11,14 @@
 
 ## Selected work
 
-### [TankControl](https://github.com/AtelierMinuit/TankControl)
+### TankControl
 
-Native macOS tooling for the HP Smart Tank 500 series and the first public Atelier Minuit project.
+Native macOS tooling for the HP Smart Tank 500 series (private repository under publication review).
 
-**Current public release:** [v1.1.0](https://github.com/AtelierMinuit/TankControl/releases/tag/v1.1.0) · MIT licensed  
+**Status:** source and release audit in progress · MIT licensed  
 **Distribution note:** the current PKG is unsigned and not notarized; the release documents this explicitly.
 
-### MarkdownDrop
+### [MarkdownDrop](https://github.com/AtelierMinuit/MarkdownDrop)
 
 Native macOS drag-and-drop document converter to Markdown with on-device Apple Vision OCR.
 
